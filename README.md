@@ -32,7 +32,7 @@ Fold by fold, LightGBM beat Mamba in 16 of 21 folds (mean difference 0.020, pair
 
 ![Per-fold test IC](results/fold_ic.png)
 
-So on this data and at this size, the hand-written Mamba did not add anything over a GRU, and neither sequence model beat the tree. An IC of 0.03 on a 5-minute horizon is small: in the later steps of this project (exit timing and distillation, separate repositories) strategies built on this LightGBM score did not survive cost and threshold robustness tests. This comparison measures ranking skill only, not tradability.
+So on this data and at this size, the plain-PyTorch Mamba did not add anything over a GRU, and neither sequence model beat the tree. An IC of 0.03 on a 5-minute horizon is small: in the later steps of this project (exit timing and distillation, separate repositories) strategies built on this LightGBM score did not survive cost and threshold robustness tests. This comparison measures ranking skill only, not tradability.
 
 ## Repository layout
 
